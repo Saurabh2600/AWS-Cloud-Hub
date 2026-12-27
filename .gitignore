@@ -1,0 +1,17 @@
+# Credentials and keys: never commit these
+*.pem
+*.ppk
+*.csv
+.env
+.aws/
+credentials
+
+# SAM and Python build files
+.aws-sam/
+packaged.yaml
+samconfig.toml
+__pycache__/
+
+# System files
+.DS_Store
+Thumbs.db
