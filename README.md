@@ -1,4 +1,4 @@
-# AWS Hands-On Labs
+# AWS Cloud Hub
 
 Five AWS labs covering monitoring, serverless APIs, containers and infrastructure as code. Each one has an architecture diagram, the final result, step-by-step screenshots, security notes and cleanup.
 
